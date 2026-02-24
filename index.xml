@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<book xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="book.xsl">
+
+    <title>XML and Web Technologies</title>
+    <author>John Smith</author>
+    <isbn>9781234567890</isbn>
+    <publisher>Tech Publications</publisher>
+    <edition>3</edition>
+    <price>450.00</price>
+
+</book>
